@@ -1,0 +1,25 @@
+# 环境变量（包含敏感信息，绝对不要提交）
+.env
+
+# 本地数据缓存（Parquet 文件体积巨大）
+/data/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# macOS 系统文件
+.DS_Store
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
